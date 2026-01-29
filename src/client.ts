@@ -1,7 +1,8 @@
-// This file is auto-generated, don't edit it
+// This file is modified from original to work with Cloudflare Workers
+// Changed: Uses local OpenApi implementation with fetch instead of @alicloud/openapi-core
 import * as $dara from '@darabonba/typescript';
-import OpenApi, * as $OpenApi from '@alicloud/openapi-core';
-import { OpenApiUtil, $OpenApiUtil }from '@alicloud/openapi-core';
+import OpenApi, * as $OpenApi from './openapi-fetch';
+import { OpenApiUtil, $OpenApiUtil } from './openapi-fetch';
 
 
 import * as $_model from './models/model';
