@@ -1,0 +1,42 @@
+{
+  "name": "@alicloud/dm20151123-cloudflare",
+  "version": "1.8.3-cloudflare",
+  "description": "Aliyun Direct Mail SDK for Cloudflare Workers - Fork of @alicloud/dm20151123",
+  "main": "dist/client.js",
+  "scripts": {
+    "test": "mocha --reporter spec --timeout 3000 test/*.test.js",
+    "test-cov": "nyc -e .ts -r=html -r:text -r:lcov npm run test",
+    "build": "tsc",
+    "prepublishOnly": "tsc"
+  },
+  "author": "Alibaba Cloud SDK (Forked for Cloudflare Workers)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/alicloud-dm20151123-cloudflare.git"
+  },
+  "keywords": [
+    "aliyun",
+    "alibaba-cloud",
+    "direct-mail",
+    "email",
+    "cloudflare-workers",
+    "serverless",
+    "edge"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "nyc": "^15.0.0",
+    "source-map-support": "^0.5.16",
+    "ts-node": "^10.0.0",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@darabonba/typescript": "^1.0.0",
+    "@alicloud/credentials": "^2.4.2"
+  },
+  "files": [
+    "dist",
+    "src"
+  ]
+}
